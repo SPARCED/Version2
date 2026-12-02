@@ -1,5 +1,5 @@
 format_version: 1 
-parameter_file: ../../model/Parameters-v1.1.tsv
+parameter_file: ../../../models/official/stochastic-gene-expression-v1.4.2/data/parameters.tsv
 problems:
   - condition_files: 
     - conditions.tsv
@@ -8,7 +8,7 @@ problems:
     observable_files:
     - observables.tsv
     sbml_files:
-    - ../../model/deterministic-interactions-v1.1.xml
-    - ../../model/stochastic-gene-expression-v1.1.xml
+    - ../../../model/official/stochastic-gene-expression-v1.4.2/deterministic-interactions.xml
+    - ../../../model/official/stochastic-gene-expression-v1.4.2/stochastic-gene-interaction.xml
     cell_count: 25
     solver: rover
