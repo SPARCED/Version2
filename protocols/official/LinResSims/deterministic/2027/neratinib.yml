@@ -1,0 +1,33 @@
+# LINRESSIMS (deterministic) - NERATINIB
+# Last update: 2026-11-24
+
+# GLOBAL EXPERIMENTAL SETTINGS
+
+# Paths, files, directories
+name: "neratinib"
+model: "/official/2027/"
+output_directory: "/results/LinResSims/deterministic/"
+sbml:
+  - "sparced_2027.xml"
+
+# Experimental settings
+nb_cells: 1
+solver: "bngsim"
+
+# PROTOCOL STEPS 
+protocol:
+  - step: 1
+    name: "Serum-starved incubation"
+    duration: 1800                # 30 minutes
+    modifications:
+      ext_comp__neratinib_: 1000  # 1 µM extracellular neratinib
+  - step: 2
+    name: "Addition of growth factors"
+    duration: 3600                # 1 hour
+    input:
+      origin: 1
+      timepoint: "last"
+    modifications:
+      exc_prot__EGF_1_: 3.3       # EGF (nM)
+      exc_prot__INS_1_: 1721.0    # Insulin (nM)
+
