@@ -1,0 +1,24 @@
+# LINRESSIMS (deterministic) - CONTROL simplified
+# Last update: 2026-11-26
+
+# GLOBAL EXPERIMENTAL SETTINGS
+
+# Paths, files, directories
+name: "control"
+model: "/official/stochastic-gene-expression-v1.4.2/"
+output_directory: "/results/LinResSims/deterministic/"
+sbml:
+  - "stochastic_gene_expression_v1_4_2.xml"
+
+# Experimental settings
+nb_cells: 1
+solver: "bngsim"
+
+# PROTOCOL STEPS 
+protocol:
+  - step: 1
+    duration: 86400               # 24 hours
+    modifications:
+      exc_prot__EGF_1_: 3.3       # EGF (nM)
+      exc_prot__INS_1_: 1721.0    # Insulin (nM)
+
