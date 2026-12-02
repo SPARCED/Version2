@@ -4,21 +4,13 @@
 # Adapted by Aurore K. Amrit
 
 
-import logging
-
 import pandas as pd
 from rover import HybridSimulator
 
-from benchtop._abstract_simulator import AbstractSimulator
-
-logging.basicConfig(
-    level=logging.DEBUG,
-    format="%(asctime)s - %(levelname)s - %(message)s",
-)
-logger = logging.getLogger(__name__)
+from solvers._abstract_solver import AbstractSolver
 
 
-class RoverSolver(AbstractSimulator):
+class RoverSolver(AbstractSolver):
     """Load partitioned SBML via Rover; couple BNGsim ODEs with StochMod tau-leap.
 
     Expects ``args.model_paths`` to list two SBML files in order:
@@ -46,12 +38,14 @@ class RoverSolver(AbstractSimulator):
         self.results_path = None
         bngsim_kwargs = kwargs.get("bngsim_kwargs", {"codegen": True})
 
+        """
         logger.debug(
             "Loading Rover hybrid: det=%s stoch=%s dt=%s",
             deterministic_sbml,
             stochastic_sbml,
             coupling_dt,
         )
+        """
         self.tool = HybridSimulator(
             deterministic_sbml,
             stochastic_sbml,
@@ -65,12 +59,12 @@ class RoverSolver(AbstractSimulator):
         t1 = float(stop + step)
         dt = float(step)
 
-        logger.debug("Rover simulate t_span=(%s, %s) dt=%s", t0, t1, dt)
+        # logger.debug("Rover simulate t_span=(%s, %s) dt=%s", t0, t1, dt)
         self.tool.run(t_span=(t0, t1), dt=dt, results_path=self.results_path)
         return self.tool.to_dataframe()
 
     def modify(self, component: str, value: int | float) -> None:
-        logger.debug("Setting %s = %s", component, value)
+        # logger.debug("Setting %s = %s", component, value)
         try:
             self.tool.update(component, float(value))
         except KeyError as e:
