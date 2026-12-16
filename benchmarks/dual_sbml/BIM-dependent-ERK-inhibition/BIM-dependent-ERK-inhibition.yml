@@ -8,7 +8,7 @@ problems:
     observable_files:
     - observables.tsv
     sbml_files:
-    - ../../../model/official/stochastic-gene-expression-v1.4.2/deterministic-interactions.xml
-    - ../../../model/official/stochastic-gene-expression-v1.4.2/stochastic-gene-interaction.xml
+    - ../../../models/official/stochastic-gene-expression-v1.4.2/deterministic-interactions.xml
+    - ../../../models/official/stochastic-gene-expression-v1.4.2/stochastic-gene-expression.xml
     cell_count: 25
     solver: rover
