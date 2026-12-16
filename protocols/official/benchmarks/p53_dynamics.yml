@@ -1,0 +1,75 @@
+# BENCHMARKS - p53 dynamics
+# Last update: 2026-12-16
+
+# GLOBAL EXPERIMENTAL SETTINGS
+
+# Paths, files, directories
+name: "p53 signaling"
+model: "/official/stochastic-gene-expression-v1.4.2"
+output_directory: "/results/benchmarks/p53-dynamics"
+sbml:
+  - "deterministic-interactions.xml"
+  - "stochastic-gene-expression.xml"
+
+# Experimental settings
+nb_cells: 20
+solver: "rover"
+
+# PROTOCOL STEPS 
+protocol:
+  - step: 1
+    name: "DNA damage perturbation at 1 nM"
+    duration: 108000
+    modifications:
+      kA67_1: 0
+      kA69_1: 0
+      nuc_abs__DNADoubleStrandBreak_: 1
+      exc_prot__EGF_1_: 0
+      exc_prot__NRG1_1_: 0
+      exc_prot__HGF_1_: 0
+      exc_prot__PDGFB_1_: 0
+      exc_cong__FGF_: 0
+      exc_cong__IGF_: 0
+      exc_prot__INS_1_: 0
+  - step: 2
+    name: "DNA damage perturbation at 4 nM"
+    duration: 108000
+    modifications:
+      kA67_1: 0
+      kA69_1: 0
+      nuc_abs__DNADoubleStrandBreak_: 4
+      exc_prot__EGF_1_: 0
+      exc_prot__NRG1_1_: 0
+      exc_prot__HGF_1_: 0
+      exc_prot__PDGFB_1_: 0
+      exc_cong__FGF_: 0
+      exc_cong__IGF_: 0
+      exc_prot__INS_1_: 0
+  - step: 3
+    name: "DNA damage perturbation at 10 nM"
+    duration: 108000
+    modifications:
+      kA67_1: 0
+      kA69_1: 0
+      nuc_abs__DNADoubleStrandBreak_: 10
+      exc_prot__EGF_1_: 0
+      exc_prot__NRG1_1_: 0
+      exc_prot__HGF_1_: 0
+      exc_prot__PDGFB_1_: 0
+      exc_cong__FGF_: 0
+      exc_cong__IGF_: 0
+      exc_prot__INS_1_: 0
+  - step: 4
+    name: "DNA damage perturbation at 25 nM"
+    duration: 108000
+    modifications:
+      kA67_1: 0
+      kA69_1: 0
+      nuc_abs__DNADoubleStrandBreak_: 25
+      exc_prot__EGF_1_: 0
+      exc_prot__NRG1_1_: 0
+      exc_prot__HGF_1_: 0
+      exc_prot__PDGFB_1_: 0
+      exc_cong__FGF_: 0
+      exc_cong__IGF_: 0
+      exc_prot__INS_1_: 0
