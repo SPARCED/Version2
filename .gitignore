@@ -7,6 +7,6 @@ models/workspace/*
 protocols/workspace/*
 
 # Raw data
-*/results/*.tsv
 *.pkl
+**/results/**/*.tsv
 
