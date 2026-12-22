@@ -1,7 +1,10 @@
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
 
+# Convert legacy Species file into updated species file format
+
 import csv
+
 
 with open("../legacy/Species.txt", newline="", encoding="utf-8") as fin, \
      open("../data/species.tsv", "w", newline="", encoding="utf-8") as fout:
@@ -36,3 +39,4 @@ with open("../legacy/Species.txt", newline="", encoding="utf-8") as fin, \
             "Undefined",                   # solver
             ",".join(annotations),         # annotations
         ])
+

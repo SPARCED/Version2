@@ -1,6 +1,9 @@
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
 
+# Create an intermediary ratelaws file based on legacy Ratelaws and StoicMat files
+# WARNING: you should have already generated a clean parameters.tsv file before running this script
+
 import pandas as pd
 import re
 

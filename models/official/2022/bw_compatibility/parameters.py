@@ -1,6 +1,8 @@
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
 
+# Create parameters file based on legacy Ratelaws file
+
 import csv
 import re
 
@@ -55,3 +57,4 @@ with open("../legacy/Ratelaws.txt", newline="", encoding="utf-8") as fin, \
             if parameter not in known_parameters:
                 writer.writerow([reaction, parameter, "lin", value, value, value, 0])
                 known_parameters.add(parameter)
+
