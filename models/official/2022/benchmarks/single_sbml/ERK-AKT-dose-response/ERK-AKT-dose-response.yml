@@ -1,0 +1,14 @@
+format_version: 1 
+parameter_file: ../../../data/parameters.tsv
+problems: 
+  - name: ERK-AKT-dose-response
+    condition_files: 
+    - conditions.tsv
+    measurement_files:
+    - measurements.tsv
+    observable_files:
+    - observables.tsv
+    sbml_files:
+    - ../../../sparced_2022_nat_comm_.xml
+    cell_count: 1
+    solver: bngsim
