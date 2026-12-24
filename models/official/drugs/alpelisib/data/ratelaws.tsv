@@ -1,5 +1,5 @@
 reactionId	compartment	equation	formula
-vAlp1	Extracellular	ext_comp__alpelisib_ => cyt_comp_in__alpelisib_	((kAlp1_1*(Cytoplasm/Extracellular))*ext_comp__alpelisib_)	
+vAlp1	Extracellular	ext_comp__alpelisib_ => cyt_comp_in__alpelisib_	((kAlp1_1*(Cytoplasm/Extracellular))*ext_comp__alpelisib_)
 vAlp2	Cytoplasm	cyt_comp_in__alpelisib_ => ext_comp__alpelisib_	kAlp2_1
 vAlp3	Cytoplasm	cyt_comp_in__alpelisib_ + cyt_cong__PIK3C_ => cyt_cong__PIK3C__alpelisib_	kAlp3_1
 vAlp4	Cytoplasm	cyt_cong__PIK3C__alpelisib_ => cyt_comp_in__alpelisib_ + cyt_cong__PIK3C_	kAlp4_1
