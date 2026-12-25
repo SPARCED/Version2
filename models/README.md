@@ -17,7 +17,7 @@ Models consist of:
 | SPARCED | | 2025 | _PLOS Comput. Biol._ | Available |
 | SPARCED | 1.4.2 | 2026 | Not published | Deprecated |
 | SPARCED | 1.4.3 | 2026 | Not published | Ongoing (most recent version) |
-| SPARCED | 2027 | Not published | Ongoing |
+| SPARCED | | 2027 | Not published | Ongoing |
 
 ### Drugs
 
