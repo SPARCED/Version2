@@ -1,0 +1,301 @@
+{
+  "e6c0198f-4bf9-4a48-9771-5ffa6bc374b5": {
+    "problem": "receptor-ligand-cooperativity",
+    "conditionId": "EGF_0p001",
+    "cell": 1,
+    "complete": false
+  },
+  "7b42197a-3c2a-403b-abf9-d003e7792d4d": {
+    "problem": "receptor-ligand-cooperativity",
+    "conditionId": "EGF_0p01",
+    "cell": 1,
+    "complete": false
+  },
+  "570831ac-a0ee-44a7-a7c4-280174ea818f": {
+    "problem": "receptor-ligand-cooperativity",
+    "conditionId": "EGF_0p1",
+    "cell": 1,
+    "complete": false
+  },
+  "4c2fa91c-a418-40c1-80bc-e5e7a48650dc": {
+    "problem": "receptor-ligand-cooperativity",
+    "conditionId": "EGF_1",
+    "cell": 1,
+    "complete": false
+  },
+  "020f1215-47b7-45e5-b739-7bb013d2eb37": {
+    "problem": "receptor-ligand-cooperativity",
+    "conditionId": "EGF_10",
+    "cell": 1,
+    "complete": false
+  },
+  "d7d5f757-13a8-4aad-b2af-89c8f23afcda": {
+    "problem": "receptor-ligand-cooperativity",
+    "conditionId": "EGF_100",
+    "cell": 1,
+    "complete": false
+  },
+  "5ed2d4ca-857f-4da3-a350-5a593951de59": {
+    "problem": "receptor-ligand-cooperativity",
+    "conditionId": "EGF_1000",
+    "cell": 1,
+    "complete": false
+  },
+  "3125222f-08b8-4381-a190-ab6c0926d2be": {
+    "problem": "receptor-ligand-cooperativity",
+    "conditionId": "H_0p001",
+    "cell": 1,
+    "complete": false
+  },
+  "ba5dcaf9-2b87-4062-af53-1c84b8d5957b": {
+    "problem": "receptor-ligand-cooperativity",
+    "conditionId": "H_0p01",
+    "cell": 1,
+    "complete": false
+  },
+  "e6c7d0dc-3d4a-464a-8c50-5248d3401c37": {
+    "problem": "receptor-ligand-cooperativity",
+    "conditionId": "H_0p1",
+    "cell": 1,
+    "complete": false
+  },
+  "00a1136d-ffe3-4e5f-a89f-9c003a2b905c": {
+    "problem": "receptor-ligand-cooperativity",
+    "conditionId": "H_1",
+    "cell": 1,
+    "complete": false
+  },
+  "63cf5a13-8865-46c8-a37b-daaab7b7dd03": {
+    "problem": "receptor-ligand-cooperativity",
+    "conditionId": "H_10",
+    "cell": 1,
+    "complete": false
+  },
+  "fc5d63b5-70c9-41eb-a5de-44862cc935f7": {
+    "problem": "receptor-ligand-cooperativity",
+    "conditionId": "H_100",
+    "cell": 1,
+    "complete": false
+  },
+  "892156ec-249a-487f-b1f3-1c327193c1d8": {
+    "problem": "receptor-ligand-cooperativity",
+    "conditionId": "H_1000",
+    "cell": 1,
+    "complete": false
+  },
+  "b9c071d4-8a1a-45ef-8e63-3805f93a19ff": {
+    "problem": "receptor-ligand-cooperativity",
+    "conditionId": "HGF_0p001",
+    "cell": 1,
+    "complete": false
+  },
+  "3820fcbe-8c78-4357-bc46-1741af754fae": {
+    "problem": "receptor-ligand-cooperativity",
+    "conditionId": "HGF_0p01",
+    "cell": 1,
+    "complete": false
+  },
+  "dae8d0b0-51ff-4947-b7e7-2a4adbc6ca4b": {
+    "problem": "receptor-ligand-cooperativity",
+    "conditionId": "HGF_0p1",
+    "cell": 1,
+    "complete": false
+  },
+  "d0004317-8f71-4747-8b85-c2211dbbe1ab": {
+    "problem": "receptor-ligand-cooperativity",
+    "conditionId": "HGF_1",
+    "cell": 1,
+    "complete": false
+  },
+  "ecfddf64-e001-4dc1-b798-d3742149b4cb": {
+    "problem": "receptor-ligand-cooperativity",
+    "conditionId": "HGF_10",
+    "cell": 1,
+    "complete": false
+  },
+  "755cca7e-3198-48ff-9147-77e81c00404a": {
+    "problem": "receptor-ligand-cooperativity",
+    "conditionId": "HGF_100",
+    "cell": 1,
+    "complete": false
+  },
+  "3d01f8e0-2291-4091-96f6-9027a14f0569": {
+    "problem": "receptor-ligand-cooperativity",
+    "conditionId": "HGF_1000",
+    "cell": 1,
+    "complete": false
+  },
+  "ced2af40-11f5-4ce5-b700-bfcf6a4102aa": {
+    "problem": "receptor-ligand-cooperativity",
+    "conditionId": "P_0p001",
+    "cell": 1,
+    "complete": false
+  },
+  "c663d1aa-cfe0-4d01-89fe-d70b4acdf8e7": {
+    "problem": "receptor-ligand-cooperativity",
+    "conditionId": "P_0p01",
+    "cell": 1,
+    "complete": false
+  },
+  "4a63ed66-9e99-4abe-8323-7d5ebaa9ca20": {
+    "problem": "receptor-ligand-cooperativity",
+    "conditionId": "P_0p1",
+    "cell": 1,
+    "complete": false
+  },
+  "43fb31cc-d708-40e3-ac63-998e450e1cfc": {
+    "problem": "receptor-ligand-cooperativity",
+    "conditionId": "P_1",
+    "cell": 1,
+    "complete": false
+  },
+  "1b572e38-e2d6-498a-8216-6b0fff6d0e3f": {
+    "problem": "receptor-ligand-cooperativity",
+    "conditionId": "P_10",
+    "cell": 1,
+    "complete": false
+  },
+  "442e2c05-4ba9-46c2-9026-d7de328e5c07": {
+    "problem": "receptor-ligand-cooperativity",
+    "conditionId": "P_100",
+    "cell": 1,
+    "complete": false
+  },
+  "5c56b0f8-db0c-43ac-aaac-f9379533f72d": {
+    "problem": "receptor-ligand-cooperativity",
+    "conditionId": "P_1000",
+    "cell": 1,
+    "complete": false
+  },
+  "760e69f4-588e-4543-855e-7cded5788173": {
+    "problem": "receptor-ligand-cooperativity",
+    "conditionId": "F_0p001",
+    "cell": 1,
+    "complete": false
+  },
+  "fe639e66-e6d6-40d1-9ead-12c3883af40e": {
+    "problem": "receptor-ligand-cooperativity",
+    "conditionId": "F_0p01",
+    "cell": 1,
+    "complete": false
+  },
+  "f964c982-aeb4-44e9-b5d9-8403000a8f0a": {
+    "problem": "receptor-ligand-cooperativity",
+    "conditionId": "F_0p1",
+    "cell": 1,
+    "complete": false
+  },
+  "d33e0981-fb05-4eaa-9731-d0c7299451c4": {
+    "problem": "receptor-ligand-cooperativity",
+    "conditionId": "F_1",
+    "cell": 1,
+    "complete": false
+  },
+  "af30d1d3-2f9e-4cd1-ad3f-3c8629c56f8c": {
+    "problem": "receptor-ligand-cooperativity",
+    "conditionId": "F_10",
+    "cell": 1,
+    "complete": false
+  },
+  "caa1c3fa-c107-4247-b8af-45e5024a4916": {
+    "problem": "receptor-ligand-cooperativity",
+    "conditionId": "F_100",
+    "cell": 1,
+    "complete": false
+  },
+  "5e961ccd-193d-493f-871b-f85b77fca8cb": {
+    "problem": "receptor-ligand-cooperativity",
+    "conditionId": "F_1000",
+    "cell": 1,
+    "complete": false
+  },
+  "73a422de-8f06-4818-9c7c-3b1776bbf8a6": {
+    "problem": "receptor-ligand-cooperativity",
+    "conditionId": "I_0p001",
+    "cell": 1,
+    "complete": false
+  },
+  "3a6c01c2-fb2f-467e-a45f-5a3d9c66354f": {
+    "problem": "receptor-ligand-cooperativity",
+    "conditionId": "I_0p01",
+    "cell": 1,
+    "complete": false
+  },
+  "a293db73-9bd8-4539-859a-b398bbeb18f0": {
+    "problem": "receptor-ligand-cooperativity",
+    "conditionId": "I_0p1",
+    "cell": 1,
+    "complete": false
+  },
+  "8f7e5b0c-c9a1-4fa7-8b4c-cb2cdbba7526": {
+    "problem": "receptor-ligand-cooperativity",
+    "conditionId": "I_1",
+    "cell": 1,
+    "complete": false
+  },
+  "089d6999-cc78-42ad-ac32-dcd6bdd6ec8d": {
+    "problem": "receptor-ligand-cooperativity",
+    "conditionId": "I_10",
+    "cell": 1,
+    "complete": false
+  },
+  "ed32da0f-d339-48f6-9096-c0494b13c661": {
+    "problem": "receptor-ligand-cooperativity",
+    "conditionId": "I_100",
+    "cell": 1,
+    "complete": false
+  },
+  "ec20580a-0608-4731-a792-4066403c900c": {
+    "problem": "receptor-ligand-cooperativity",
+    "conditionId": "I_1000",
+    "cell": 1,
+    "complete": false
+  },
+  "acf95ff1-c2c2-48f1-91d6-9dd28cfccf75": {
+    "problem": "receptor-ligand-cooperativity",
+    "conditionId": "INS_0p001",
+    "cell": 1,
+    "complete": false
+  },
+  "7c8b2d74-d913-4141-9cdb-339b12372ac9": {
+    "problem": "receptor-ligand-cooperativity",
+    "conditionId": "INS_0p01",
+    "cell": 1,
+    "complete": false
+  },
+  "c5b2672a-4bd6-4b49-8649-b62420ffedd0": {
+    "problem": "receptor-ligand-cooperativity",
+    "conditionId": "INS_0p1",
+    "cell": 1,
+    "complete": false
+  },
+  "f9312187-b019-48a4-9b39-bd0a224c5343": {
+    "problem": "receptor-ligand-cooperativity",
+    "conditionId": "INS_1",
+    "cell": 1,
+    "complete": false
+  },
+  "ec47c12d-e04d-407d-a570-9ece6278d35f": {
+    "problem": "receptor-ligand-cooperativity",
+    "conditionId": "INS_10",
+    "cell": 1,
+    "complete": false
+  },
+  "2e64bf70-deab-48fc-a9c9-882a4b5b2a9c": {
+    "problem": "receptor-ligand-cooperativity",
+    "conditionId": "INS_100",
+    "cell": 1,
+    "complete": false
+  },
+  "03dc82b6-deff-4d13-8cdd-f08cf1085d5a": {
+    "problem": "receptor-ligand-cooperativity",
+    "conditionId": "INS_1000",
+    "cell": 1,
+    "complete": false
+  },
+  "__problems__": {
+    "receptor-ligand-cooperativity": {
+      "complete": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+format_version: 1 
+parameter_file: ../../../models/official/2025/data/parameters.tsv
+problems: 
+  - name: p53-dynamics
+    condition_files: 
+    - conditions.tsv
+    measurement_files:
+    - measurements.tsv
+    observable_files:
+    - observables.tsv
+    sbml_files:   
+    - ../../../models/official/2025/deterministic-interactions.xml
+    - ../../../models/official/2025/stochastic-gene-expression.xml
+    cell_count: 20
+    solver: rover

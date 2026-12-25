@@ -1,0 +1,25 @@
+{
+  "989048db-b759-44f8-a496-66acccdeacb2": {
+    "problem": "survival-signaling",
+    "conditionId": "TRAIL_only",
+    "cell": 1,
+    "complete": false
+  },
+  "17622901-7766-4a10-a4c0-92379760721d": {
+    "problem": "survival-signaling",
+    "conditionId": "TRAIL_ERK_AKT",
+    "cell": 1,
+    "complete": false
+  },
+  "2a7e432a-7497-414e-878a-54b0252098a7": {
+    "problem": "survival-signaling",
+    "conditionId": "TRIAL_PUMA_NOXA",
+    "cell": 1,
+    "complete": false
+  },
+  "__problems__": {
+    "survival-signaling": {
+      "complete": false
+    }
+  }
+}
