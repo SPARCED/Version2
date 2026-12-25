@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <sbml xmlns="http://www.sbml.org/sbml/level3/version2/core" level="3" version="2">
-  <model id="stochastic_gene_expression" name="Stochastic Gene Expression v1.4.2 ">
+  <model id="stochastic_part" name="SPARCED 1.4.2 ">
     <listOfUnitDefinitions>
       <unitDefinition id="nM" name="nanomole/litre">
         <listOfUnits>
