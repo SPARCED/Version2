@@ -10,14 +10,14 @@ Models consist of:
 
 ### Cell models
 
-| Model name | Year | Publication | Status |
-| :---: | :---: | :---: | :---: |
-| SPARCED | 2022 | _Nat. comm._ | Available |
-| SPARCED | 2023 | _Bioinformatics Advances_ | Ongoing |
-| SPARCED | 2025 | _PLOS Comput. Biol._ | Available |
-| SingleCell | 2026 | Not published | Deprecated |
+| Model name | Version | Year | Publication | Status |
+| :--------: | :-----: | :--: | :---------: | :----: |
+| SPARCED | | 2022 | _Nat. comm._ | Available |
+| SPARCED | | 2023 | _Bioinformatics Advances_ | Ongoing |
+| SPARCED | | 2025 | _PLOS Comput. Biol._ | Available |
+| SPARCED | 1.4.2 | 2026 | Not published | Deprecated |
+| SPARCED | 1.4.3 | 2026 | Not published | Ongoing (most recent version) |
 | SPARCED | 2027 | Not published | Ongoing |
-| Stochastic Gene Expression v 1.4.2 | 2026 | Not published | Deprecated, see v 1.4.3 |
 
 ### Drugs
 
