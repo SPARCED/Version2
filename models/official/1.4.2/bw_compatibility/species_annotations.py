@@ -1,6 +1,8 @@
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
 
+# Merge species type and annotations into the same species file
+
 import pandas as pd
 
 

@@ -1,6 +1,8 @@
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
 
+# Extract modifiers from the equations and add them to the ratelaws file
+
 from pathlib import Path
 
 import re
