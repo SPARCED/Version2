@@ -1,0 +1,15 @@
+format_version: 1 
+parameter_file: ../../../../models/official/1.4.2/data/parameters.tsv
+problems: 
+  - name: TRAIL-percent-death
+    condition_files: 
+    - conditions.tsv
+    measurement_files:
+    - measurements.tsv
+    observable_files:
+    - observables.tsv
+    sbml_files:   
+    - ../../../../models/official/1.4.2/deterministic-part.xml
+    - ../../../../models/official/1.4.2/stochastic-part.xml
+    cell_count: 10
+    solver: rover
