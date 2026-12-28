@@ -29,8 +29,8 @@ def convert_model(relative_path: str | Path):
 
 
 if __name__ == "__main__":
-    convert_model("/official/2022")
-    partition_sbml("../../models/official/2022/sparced_2022_nat_comm_.xml",
-                   "../../models/official/2022/data/species.tsv",
-                   "../../models/official/2022/")
+    convert_model("/official/1.4.3")
+    partition_sbml("../../models/official/1.4.3/sparced_1_4_3.xml",
+                   "../../models/official/1.4.3/data/species.tsv",
+                   "../../models/official/1.4.3/")
 
