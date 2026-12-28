@@ -1,0 +1,31 @@
+# General infos
+name: "SPARCED_V1_4_3"
+header: "Under Construction"
+location: "."
+version: "1.4.3"
+description: "Configuration for loading reference and swappable input files"
+author: "Marc Birtwistle"
+
+# Compilation
+compilation:
+    directory: "."
+    files:
+      compartments: "SPARCED-Compartments-v143.tsv"
+      ratelaws: "SPARCED-Ratelaws-v143.tsv"
+      species: "SPARCED-Species-v143.tsv"
+      parameters: "SPARCED-Parameters-v143.tsv"
+      annotations: "SPARCED-Annotations-v143.tsv"
+      
+# Build outputs (relative to this config file's directory unless absolute)
+output:
+  directory: "output"
+  # Intermediate Antimony text is written alongside the SBML unless disabled
+  keep_antimony: true
+
+# Settings used by: python -m create_model --partition-sbml
+# Reactions with a Stochastic species as reactant/product go to the stochastic
+# model (modifiers alone do not count); all other reactions go deterministic.
+# Each partition keeps only species/parameters that participate in its reactions.
+partition:
+  stochastic_model_id: "stochastic-gene-expression-v1.4.3"
+  deterministic_model_id: "deterministic-interactions-v1.4.3"
