@@ -2519,12 +2519,8 @@ cyt_cong__p_MEK__RAS__GTP__RAF1_1__RAF1_1_	P01112	Protein
 cyt_cong__p_MEK__RAS__GTP__RAF1_1__RAF1_1_	CHEBI:15996	Metabolite
 cyt_cong__p_MEK__RAS__GTP__RAF1_1__RAF1_1_	P04049-1	Protein
 nuc_prot__FOXO3_1_	O43524-1	Protein
-cyt_abs__MEKinhibitor_		Protein
-cyt_abs__MEKinhibitor__p_p_MEK_		Protein
 cyt_abs__MEKinhibitor__p_p_MEK_	Q02750	Protein
 cyt_abs__MEKinhibitor__p_p_MEK_	P36507	Protein
-cyt_abs__AKTinhibitor_		Protein
-cyt_abs__AKTinhibitor__AKT_		Protein
 cyt_abs__AKTinhibitor__AKT_	P31749	Protein
 cyt_abs__AKTinhibitor__AKT_	P31751	Protein
 cyt_abs__TotalmRNA_	ChEBI:33699	Protein
