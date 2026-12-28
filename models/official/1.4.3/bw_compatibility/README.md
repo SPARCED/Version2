@@ -12,7 +12,9 @@ Copy the legacy file and rename it.
 
 ## Ratelaws
 
-Run the ```modifierSpecieReference.py``` script on the legacy file.
+Replace all semi-colons ";" by reaction arrows "=>" in the legacy ratelaws file.
+
+Next, run the ```modifierSpecieReference.py``` script on the legacy file.
 
 ## Species
 
