@@ -1,7 +1,7 @@
 format_version: 1 
-parameter_file: ../../../data/parameters.tsv
+parameter_file: ../../../../models/official/2022/data/parameters.tsv
 problems: 
-  - name: ERK-AKT-dose-response
+  - name: "ribosome-doubling-rate"
     condition_files: 
     - conditions.tsv
     measurement_files:
@@ -9,6 +9,6 @@ problems:
     observable_files:
     - observables.tsv
     sbml_files:
-    - ../../../sparced_2022_nat_comm_.xml
+    - ../../../../models/official/2022/sparced_2022_nat_comm_.xml
     cell_count: 1
     solver: bngsim
