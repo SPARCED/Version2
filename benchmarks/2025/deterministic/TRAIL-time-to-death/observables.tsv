@@ -1,0 +1,4 @@
+observableId	observableFormula	noiseFormula
+cPARP_total	cPARP*1	1
+PARP_total	PARP*1	1
+TRAIL_to_ngPer_mL	L*25.97402597402597	1
