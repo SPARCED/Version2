@@ -1,0 +1,487 @@
+{
+  "75cc6e3a-5407-4efa-b1ca-e0448974fe5a": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_1",
+    "cell": 1,
+    "complete": false
+  },
+  "4c4b1de6-9199-4f0c-9aa6-3c15a3e1cb00": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_1",
+    "cell": 2,
+    "complete": false
+  },
+  "f221ec7e-331b-41c9-aafb-56a3f1651e48": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_1",
+    "cell": 3,
+    "complete": false
+  },
+  "b5fbfa63-ce3c-40d8-9a4b-0425b750a0a3": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_1",
+    "cell": 4,
+    "complete": false
+  },
+  "43dd5278-727f-4d7d-93ac-2d1b399075f9": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_1",
+    "cell": 5,
+    "complete": false
+  },
+  "5e0bf9c5-335e-4ea5-a5e6-98f536264f3d": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_1",
+    "cell": 6,
+    "complete": false
+  },
+  "cc55322a-3299-435b-9c0d-92d7f7e729d9": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_1",
+    "cell": 7,
+    "complete": false
+  },
+  "289e9f88-7413-4f8e-9512-3fe7cee275a4": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_1",
+    "cell": 8,
+    "complete": false
+  },
+  "6a8ec8f7-f42d-4a16-b29a-3a832ba813a2": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_1",
+    "cell": 9,
+    "complete": false
+  },
+  "4c07a0d1-298f-4455-a4c6-f70dd884bf96": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_1",
+    "cell": 10,
+    "complete": false
+  },
+  "21aa31f9-d369-46cf-abb8-fcb8be5a9e50": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_1",
+    "cell": 11,
+    "complete": false
+  },
+  "c22c7350-1c2e-40dd-aa75-613a17790fbf": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_1",
+    "cell": 12,
+    "complete": false
+  },
+  "ba930723-3c25-436c-b698-5a7d277015a2": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_1",
+    "cell": 13,
+    "complete": false
+  },
+  "c9193f5a-a647-47cc-9686-a0edfd013b9f": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_1",
+    "cell": 14,
+    "complete": false
+  },
+  "6bc4c5b4-964b-4194-b6d5-a76f7aa880f0": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_1",
+    "cell": 15,
+    "complete": false
+  },
+  "a5a158c0-019e-4f63-92c1-04a24ea87c8c": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_1",
+    "cell": 16,
+    "complete": false
+  },
+  "31dd3e35-e1ab-4648-ba5b-1a5d3a7a6aea": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_1",
+    "cell": 17,
+    "complete": false
+  },
+  "8006b57d-2d21-42c7-84a5-353ce0788720": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_1",
+    "cell": 18,
+    "complete": false
+  },
+  "21cfb6fa-07d4-42d0-94fd-3cb837dc1158": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_1",
+    "cell": 19,
+    "complete": false
+  },
+  "5f6e6857-9279-4961-abe9-ab55e4ba3080": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_1",
+    "cell": 20,
+    "complete": false
+  },
+  "d48aae86-d092-4ff9-90e9-f9e44bb57609": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_4",
+    "cell": 1,
+    "complete": false
+  },
+  "f32b9426-96ab-4005-9bf3-b5002d5d407b": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_4",
+    "cell": 2,
+    "complete": false
+  },
+  "1296e65d-47ae-4811-b141-36b4a03e7e9a": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_4",
+    "cell": 3,
+    "complete": false
+  },
+  "29154be3-bf42-4447-9cba-fbb525824c0b": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_4",
+    "cell": 4,
+    "complete": false
+  },
+  "0a023c1b-d39b-41e9-b76c-12a52713eb5a": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_4",
+    "cell": 5,
+    "complete": false
+  },
+  "0a75ffb0-043e-42c0-b187-c5cfcd1a6a8e": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_4",
+    "cell": 6,
+    "complete": false
+  },
+  "11e42841-6770-4fea-b18e-dd7f2bd503fd": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_4",
+    "cell": 7,
+    "complete": false
+  },
+  "25be9a8e-a9f1-4b9f-bfed-5b10afed4826": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_4",
+    "cell": 8,
+    "complete": false
+  },
+  "ca6f28d2-4fcf-4e44-9358-353b24077ef6": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_4",
+    "cell": 9,
+    "complete": false
+  },
+  "21bb06f5-7bc8-4b19-9fcc-931448dde1aa": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_4",
+    "cell": 10,
+    "complete": false
+  },
+  "ea633085-c7a3-4a36-9a44-ca873392bc87": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_4",
+    "cell": 11,
+    "complete": false
+  },
+  "1c514b18-880c-4740-9312-94f581199042": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_4",
+    "cell": 12,
+    "complete": false
+  },
+  "bdad5863-5d08-4a19-8db7-4a3b2ea42215": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_4",
+    "cell": 13,
+    "complete": false
+  },
+  "21157993-8b08-4e45-b075-4ab0300e8321": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_4",
+    "cell": 14,
+    "complete": false
+  },
+  "95b7209e-3f19-46fc-81cb-ba8ecfa0612a": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_4",
+    "cell": 15,
+    "complete": false
+  },
+  "854a47ed-c328-4d88-b716-c2a0d016ad5b": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_4",
+    "cell": 16,
+    "complete": false
+  },
+  "eb069355-a130-4164-b713-f302d5bf2bbe": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_4",
+    "cell": 17,
+    "complete": false
+  },
+  "ddd69288-307b-4158-a603-0336e5474c26": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_4",
+    "cell": 18,
+    "complete": false
+  },
+  "4a2f33c3-11b8-487e-bad9-e590fc01f5df": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_4",
+    "cell": 19,
+    "complete": false
+  },
+  "a9d83b07-6b66-4fab-8a73-848915c56033": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_4",
+    "cell": 20,
+    "complete": false
+  },
+  "40f1bf6b-35cb-42ed-86a3-2414a1126e73": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_10",
+    "cell": 1,
+    "complete": false
+  },
+  "f6d06f06-f343-4e76-a539-f698bf0f5d71": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_10",
+    "cell": 2,
+    "complete": false
+  },
+  "7f684941-ad8a-4a27-a0d9-b2eff5678ffd": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_10",
+    "cell": 3,
+    "complete": false
+  },
+  "dd70a2dd-4ae4-4754-8d98-4a2ede7dd7ed": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_10",
+    "cell": 4,
+    "complete": false
+  },
+  "448dbba3-0036-4029-8233-19f5fd430565": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_10",
+    "cell": 5,
+    "complete": false
+  },
+  "5a70eda1-e394-451c-9e7b-909e2d8f09e6": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_10",
+    "cell": 6,
+    "complete": false
+  },
+  "67c8ce44-0202-4e93-876c-2dcc5de820c0": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_10",
+    "cell": 7,
+    "complete": false
+  },
+  "c22d9a45-4a32-4c5a-baf7-ec08b6fd3cac": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_10",
+    "cell": 8,
+    "complete": false
+  },
+  "d73d1644-44ef-4d61-8f8a-d6b8a73f3d67": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_10",
+    "cell": 9,
+    "complete": false
+  },
+  "fc474d07-eab0-49b8-b25b-2b052470e370": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_10",
+    "cell": 10,
+    "complete": false
+  },
+  "f65eee85-93f5-4c0d-b9c5-e01a0c189fd6": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_10",
+    "cell": 11,
+    "complete": false
+  },
+  "8ee3096b-dc83-455f-b79f-c692771b8fcb": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_10",
+    "cell": 12,
+    "complete": false
+  },
+  "f10216d1-fcb8-4a27-abeb-9dda2f67ae0f": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_10",
+    "cell": 13,
+    "complete": false
+  },
+  "91b636f4-0820-499a-919e-babf4815aae3": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_10",
+    "cell": 14,
+    "complete": false
+  },
+  "5fc59f0a-97fb-4a65-a371-2e140946a335": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_10",
+    "cell": 15,
+    "complete": false
+  },
+  "b3f3909a-edd3-4f07-bf2d-8ffe1e853119": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_10",
+    "cell": 16,
+    "complete": false
+  },
+  "93db41dc-64a6-4589-8efe-2da36f6c8a01": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_10",
+    "cell": 17,
+    "complete": false
+  },
+  "ca55cd56-fe65-4cb8-96cd-1c96121dc9a2": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_10",
+    "cell": 18,
+    "complete": false
+  },
+  "150ee393-ffda-4c0a-aa38-c76602dbec83": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_10",
+    "cell": 19,
+    "complete": false
+  },
+  "65c189c7-8847-4d70-a34c-1b09ca175332": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_10",
+    "cell": 20,
+    "complete": false
+  },
+  "3ea89809-31a9-43a5-9f4d-7ddc410d5d2a": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_25",
+    "cell": 1,
+    "complete": false
+  },
+  "e3436a30-a3f7-4807-985f-6f5e458dfbe2": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_25",
+    "cell": 2,
+    "complete": false
+  },
+  "d63c8dd1-8a7a-49a8-b998-11117b61fd6f": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_25",
+    "cell": 3,
+    "complete": false
+  },
+  "80272764-8679-49e0-bf66-a34684fd8966": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_25",
+    "cell": 4,
+    "complete": false
+  },
+  "4c251b30-2a90-42aa-a5e8-53e95593a5ef": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_25",
+    "cell": 5,
+    "complete": false
+  },
+  "91dc17ac-1316-4a19-a4ba-14e0304645a0": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_25",
+    "cell": 6,
+    "complete": false
+  },
+  "b1b37421-7ec1-452f-8460-0c37b8d8b7a2": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_25",
+    "cell": 7,
+    "complete": false
+  },
+  "93fcf92a-8b36-427b-80db-37aa79140f0f": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_25",
+    "cell": 8,
+    "complete": false
+  },
+  "545b7bc7-ea8f-48fe-b483-dfdaf826b282": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_25",
+    "cell": 9,
+    "complete": false
+  },
+  "ce44b11c-6d30-4f0e-9735-6e17a2a74f1e": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_25",
+    "cell": 10,
+    "complete": false
+  },
+  "077cbd0e-8a31-4fdf-b8e7-0218779365d3": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_25",
+    "cell": 11,
+    "complete": false
+  },
+  "440e6a37-3585-47f7-b446-cfa9dd5a30b8": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_25",
+    "cell": 12,
+    "complete": false
+  },
+  "444a51fb-d33f-420e-901b-46fd3567d737": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_25",
+    "cell": 13,
+    "complete": false
+  },
+  "efd85f4e-d4a6-4c43-8451-41383e7e8c6d": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_25",
+    "cell": 14,
+    "complete": false
+  },
+  "7555491e-fbe4-4ad5-a790-50853af8e5ae": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_25",
+    "cell": 15,
+    "complete": false
+  },
+  "dee3adb3-7cf6-4656-a634-052433140b40": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_25",
+    "cell": 16,
+    "complete": false
+  },
+  "57d2bf9e-3549-4b61-8d85-87f368f7d29c": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_25",
+    "cell": 17,
+    "complete": false
+  },
+  "41e2dd8e-e2d0-4ce5-af42-4cfcac68dbbc": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_25",
+    "cell": 18,
+    "complete": false
+  },
+  "9db5ac50-7f0e-4e60-8166-8f28cc66ca1b": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_25",
+    "cell": 19,
+    "complete": false
+  },
+  "456662eb-5fc3-4d4b-8bb4-b41a3ad216ae": {
+    "problem": "p53-dynamics",
+    "conditionId": "DamageDSB_25",
+    "cell": 20,
+    "complete": false
+  },
+  "__problems__": {
+    "p53-dynamics": {
+      "complete": false
+    }
+  }
+}
